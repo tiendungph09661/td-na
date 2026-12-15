@@ -1,0 +1,23 @@
+HUONG DAN THEM ANH VA CHINH GIAO DIEN
+
+1. Mo thu muc images.
+2. Copy anh cua hai ban vao thu muc nay va doi ten thanh:
+   anh-1.jpg
+   anh-2.jpg
+   anh-3.jpg
+   anh-4.jpg
+   (Co the dung PNG/WebP, nhung can sua phan duoi ten file trong index.html cho khop.)
+
+3. Mo index.html bang Chrome/Safari de xem website.
+
+4. Chinh bo cuc trong style.css:
+   - .photo-grid: so cot, khoang cach giua cac anh.
+   - .photo-card: vien, nen, do tron goc va hieu ung the anh.
+   - .photo-frame: ti le khung anh (aspect-ratio).
+   - @media: bo cuc tren dien thoai.
+
+5. Doi anh: chi can thay file trong images va giu nguyen ten.
+   Neu muon them anh, copy them mot khoi <figure class="photo-card">... trong index.html
+   va sua duong dan images/anh-moi.jpg.
+
+Luu y: index.html va style.css phai nam cung mot thu muc; thu muc images nam canh index.html.

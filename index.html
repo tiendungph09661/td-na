@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#190d28">
+<title >TD and NA — Our Love Story ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+<div class="intro-screen" id="introScreen" role="dialog" aria-modal="true" aria-labelledby="introMessage">
+  <div class="intro-stars" id="introStars" aria-hidden="true"></div>
+  <div class="intro-hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span>♡</span><span>♥</span><span>♡</span>
+  </div>
+  <div class="intro-content">
+    <p class="intro-message" id="introMessage">Anh có một điều muốn dành riêng cho Em...</p>
+    <button class="intro-envelope-button" id="openLetterBtn" type="button" aria-label="Mở phong thư">
+      <span class="intro-envelope" aria-hidden="true">
+        <span class="intro-letter"></span>
+        <span class="intro-flap"></span>
+        <span class="intro-seal">♡</span>
+      </span>
+      <span class="intro-hint">Chạm vào phong thư để mở</span>
+    </button>
+  </div>
+</div>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<div class="wrap" id="mainContent" inert>
+<nav><div class="logo">♡ câu chuyện của chúng tui nè ♡</div><div class="pill">19 · 10 · 2024</div></nav>
+<header class="hero">
+  <!-- <div class="eyebrow">a little page for our forever</div> -->
+  <h1>♥Tiến Dũng♥<em>&</em>♥Ngọc Anh♥</h1>
+  <div class="subtitle">Mỗi ngày bên nhau là một điều kỳ diệu.</div>
+  <div class="big-heart">♥</div>
+  <div class="subtitle">Từ 19 tháng 10, 2024 — câu chuyện của chúng mình bắt đầu.</div>
+  <button class="open-btn" id="openBtn">Ngọc Anh thân mến vui lòng click vào để mở câu chuyện tình yêu 2 đứa ♡</button>
+</header>
+<section class="reveal" id="counterSection">
+  <div class="section-kicker">every second with you</div>
+  <h2>Chúng mình đã bên nhau</h2>
+  <div class="counter-card">
+    <div class="counter-intro">Và vẫn đang viết tiếp câu chuyện này...</div>
+    <div class="counter">
+      <div class="unit"><span class="num" id="years">0</span><small>Năm yêu nhau</small></div>
+      <div class="unit"><span class="num" id="days">0</span><small>Ngày</small></div>
+      <div class="unit"><span class="num" id="hours">00</span><small>Giờ</small></div>
+      <div class="unit"><span class="num" id="minutes">00</span><small>Phút</small></div>
+      <div class="unit"><span class="num" id="seconds">00</span><small>Giây</small></div>
+    </div>
+    <div class="since">Bắt đầu từ ngày 19/10/2024 · từng giây đều đáng nhớ</div>
+  </div>
+</section>
+
+<section class="reveal photo-section" id="ourPhotos">
+  <div class="section-kicker">little moments, forever memories</div>
+  <h2>Khoảnh khắc của chúng mình 📸</h2>
+  <p class="gallery-intro">Những bức ảnh nhỏ, cất giữ những ngày thật đẹp của Anh và Em.</p>
+  <div class="photo-grid">
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 01</b></div>
+            <img src="images/1.JPG" alt="Kỷ niệm của Anh và Em 1" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Ngày đầu tiên đáng nhớ</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 02</b></div>
+            <img src="images/2.jpg" alt="Kỷ niệm của Anh và Em 2" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Một ngày bình yên</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 03</b></div>
+            <img src="images/3.jpg" alt="Kỷ niệm của Anh và Em 3" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Nụ cười của chúng mình</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 04</b></div>
+            <img src="images/4.jpg" alt="Kỷ niệm của Anh và Em 4" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Và còn thật nhiều ngày phía trước...</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 05</b></div>
+            <img src="images/5.JPG" alt="Kỷ niệm của Anh và Em 5" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Một kỷ niệm thật đẹp</figcaption>
+    </figure>
+    <figure class="photo-card">
+      <div class="photo-flip" tabindex="0">
+        <div class="photo-flip-inner">
+          <div class="photo-face photo-front"><div class="photo-frame">
+            <div class="photo-placeholder"><span>♡</span><b>Ảnh kỷ niệm 06</b></div>
+            <img src="images/6.jpg" alt="Kỷ niệm của Anh và Em 6" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'">
+          </div></div>
+          <div class="photo-face photo-back"><b>I Love YOU</b><small>Anh Yêu Em</small></div>
+        </div>
+      </div>
+      <figcaption>Thêm thật nhiều ngày phía trước</figcaption>
+    </figure>
+  </div>
+  <!-- <div class="note">Gợi ý: dùng ảnh JPG, PNG hoặc WebP; giữ đúng tên file để ảnh tự hiển thị.</div> -->
+</section>
+
+<section class="reveal">
+  <div class="section-kicker">a letter from my heart</div>
+  <h2>Một lá thư dành cho Em 💌</h2>
+  <div class="letter-wrap">
+    <article class="envelope">
+      <div class="letter-label">to my favorite person</div>
+      <div class="letter-title">Gửi Em, người Anh thương.</div>
+      <div class="letter-body">Có những điều thật khó nói thành lời, nhưng Anh vẫn muốn viết ra đây, để Em biết rằng sự xuất hiện của Em đã khiến những ngày bình thường của Anh trở nên đặc biệt hơn rất nhiều.
+
+Cảm ơn Em vì đã đến, vì những nụ cười dịu dàng, những lời hỏi han giản dị và cả những khoảnh khắc mình chỉ cần ở cạnh nhau cũng đủ thấy bình yên. Từ ngày 19 tháng 10 năm 2024, chúng mình đã có thêm một ngày kỷ niệm để nâng niu — và Anh mong sẽ còn thật nhiều ngày như thế nữa.
+
+Anh biết tình yêu không phải lúc nào cũng chỉ có những ngày nắng. Sẽ có lúc chúng mình mệt mỏi, giận hờn hay chưa hiểu nhau. Nhưng Anh mong dù thế nào, mình vẫn kiên nhẫn lắng nghe, nắm tay nhau và cùng tìm cách bước tiếp.
+
+Anh không hứa sẽ biến mọi ngày thành cổ tích. Anh chỉ mong được cùng Em tạo nên những điều nhỏ bé mà chân thành: một tin nhắn hỏi thăm, một cái ôm thật lâu, những tiếng cười vu vơ và cảm giác luôn có một người ở bên.
+
+Cảm ơn Em vì đã là một phần trong câu chuyện của Anh. Mong rằng khi thời gian trôi qua, chúng mình vẫn nhìn nhau bằng ánh mắt dịu dàng như những ngày đầu.
+
+Thương Em — hôm nay, ngày mai và thật nhiều ngày về sau. ♡</div>
+      <div class="signature">Anh yêu Em thật nhiều ♥</div>
+    </article>
+  </div>
+  <!-- <div class="note">Dành riêng cho Anh và Em · 19.10.2024</div> -->
+</section>
+<footer>Design by Tiến Dũng người yêu em · <a href="https://www.facebook.com/moonylanhlung/" target="_blank" rel="noopener noreferrer">Click mở cuộc trò chuyện</a> ♡</footer>
+</div>
+<button class="music" id="musicBtn" aria-label="Bật hoặc tắt nhạc" inert>
+  <span class="vinyl-record" aria-hidden="true"><span class="vinyl-center"></span></span>
+  <span id="musicLabel">Bật nhạc dịu dàng</span>
+</button>
+<audio id="backgroundMusic" src="cuoithoiem.mp3" autoplay loop preload="auto"></audio>
+<dialog class="photo-viewer" id="photoViewer" aria-label="Xem ảnh kỷ niệm">
+  <button class="photo-viewer-close" id="photoViewerClose" type="button" aria-label="Đóng ảnh">×</button>
+  <img id="photoViewerImage" alt="">
+  <p id="photoViewerCaption"></p>
+</dialog>
+<script>
+const LOVE_DATE = new Date(2024, 9, 19, 0, 0, 0);
+function updateCounter(){
+  const diff=Math.max(0,Date.now()-LOVE_DATE.getTime());
+  const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+  const now=new Date();
+  let years=now.getFullYear()-LOVE_DATE.getFullYear();
+  const anniversary=new Date(LOVE_DATE);
+  anniversary.setFullYear(LOVE_DATE.getFullYear()+years);
+  if(now<anniversary)years--;
+  document.getElementById('years').textContent=String(Math.max(0,years));
+  document.getElementById('days').textContent=d.toLocaleString('vi-VN');
+  document.getElementById('hours').textContent=String(h).padStart(2,'0');
+  document.getElementById('minutes').textContent=String(m).padStart(2,'0');
+  document.getElementById('seconds').textContent=String(s).padStart(2,'0');
+}
+updateCounter();setInterval(updateCounter,1000);
+
+const music=document.getElementById('backgroundMusic');
+function updateMusicButton(isPlaying){
+  const btn=document.getElementById('musicBtn'),label=document.getElementById('musicLabel');
+  if(isPlaying){
+    label.textContent='Đang phát Cưới thôi em';
+    btn.classList.add('playing');
+  }else{
+    label.textContent='Bật nhạc Cưới thôi em';
+    btn.classList.remove('playing');
+  }
+}
+music.addEventListener('play',()=>updateMusicButton(true));
+music.addEventListener('pause',()=>updateMusicButton(false));
+const introScreen=document.getElementById('introScreen');
+const introButton=document.getElementById('openLetterBtn');
+introButton.addEventListener('click',()=>{
+  if(introScreen.classList.contains('opening'))return;
+  introButton.disabled=true;
+  introScreen.classList.add('opening');
+  playMusic();
+  setTimeout(()=>introScreen.classList.add('is-leaving'),1250);
+  setTimeout(()=>{
+    introScreen.hidden=true;
+    introScreen.setAttribute('aria-hidden','true');
+    document.body.classList.remove('intro-active');
+    document.getElementById('mainContent').removeAttribute('inert');
+    document.getElementById('musicBtn').removeAttribute('inert');
+    document.getElementById('openBtn').focus({preventScroll:true});
+  },2100);
+});
+async function playMusic(){
+  try{
+    await music.play();
+  }catch(error){
+    const label=document.getElementById('musicLabel');
+    if(error.name==='NotAllowedError'){
+      label.textContent='Nhấn để bật nhạc';
+    }else{
+      label.textContent='Không thể phát nhạc';
+      console.error('Không thể phát cuoithoiem.mp3:',error);
+    }
+  }
+}
+async function toggleMusic(){
+  if(music.paused)await playMusic();
+  else music.pause();
+}
+document.getElementById('musicBtn').addEventListener('click',toggleMusic);
+document.getElementById('openBtn').addEventListener('click',()=>{document.getElementById('counterSection').scrollIntoView({behavior:'smooth'});if(music.paused)playMusic();});
+playMusic();
+const stars=document.getElementById('stars');
+const introStars=document.getElementById('introStars');
+for(let i=0;i<65;i++){
+  const left=Math.random()*100+'%',top=Math.random()*100+'%';
+  const s=document.createElement('i');s.className='star';s.style.left=left;s.style.top=top;s.style.animationDelay=Math.random()*4+'s';s.style.animationDuration=(2+Math.random()*3)+'s';stars.appendChild(s);
+  const introStar=document.createElement('i');introStar.className='intro-star';introStar.style.left=left;introStar.style.top=top;introStar.style.animationDelay=Math.random()*3+'s';introStar.style.animationDuration=(1.5+Math.random()*3)+'s';introStars.appendChild(introStar);
+}
+const hearts=document.getElementById('hearts');
+for(let i=0;i<16;i++){const h=document.createElement('span');h.className='float-heart';h.textContent=['♡','♥','✧'][i%3];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*20)+'px';h.style.animationDuration=(12+Math.random()*15)+'s';h.style.animationDelay=(-Math.random()*25)+'s';hearts.appendChild(h);}
+let lastCursorHeart=0;
+document.addEventListener('pointermove',event=>{
+  if(event.pointerType!=='mouse'||Date.now()-lastCursorHeart<90)return;
+  lastCursorHeart=Date.now();
+  const heart=document.createElement('span');
+  heart.className='cursor-heart';
+  heart.textContent=Math.random()<.5?'♡':'♥';
+  heart.style.left=event.clientX+'px';
+  heart.style.top=event.clientY+'px';
+  heart.style.fontSize=(14+Math.random()*14)+'px';
+  heart.addEventListener('animationend',()=>heart.remove(),{once:true});
+  document.body.appendChild(heart);
+});
+const photoCards=Array.from(document.querySelectorAll('.photo-card'));
+const photoGrid=document.querySelector('.photo-grid');
+const photoViewer=document.getElementById('photoViewer');
+const photoViewerImage=document.getElementById('photoViewerImage');
+const photoViewerCaption=document.getElementById('photoViewerCaption');
+let photoViewerScrollY=0;
+let photoViewerOpener=null;
+let photoSequenceComplete=false;
+photoCards.forEach(card=>card.classList.add('photo-pending'));
+let photoSequenceStarted=false;
+function startPhotoSequence(){
+  if(photoSequenceStarted)return;
+  photoSequenceStarted=true;
+  const revealDelay=650,flipDelay=photoCards.length*revealDelay+500;
+  photoCards.forEach((card,index)=>{
+    setTimeout(()=>card.classList.add('photo-visible'),index*revealDelay);
+    setTimeout(()=>card.classList.add('is-flipped'),flipDelay+index*450);
+  });
+  setTimeout(()=>{
+    photoSequenceComplete=true;
+    photoGrid.classList.add('photo-sequence-complete');
+  },flipDelay+(photoCards.length-1)*450+800);
+}
+function showPhoto(card){
+  if(!photoSequenceComplete)return;
+  const image=card.querySelector('.photo-frame img');
+  if(!image)return;
+  photoViewerScrollY=window.scrollY;
+  photoViewerOpener=card.querySelector('.photo-flip');
+  photoViewerOpener?.focus({preventScroll:true});
+  photoViewerImage.src=image.currentSrc||image.src;
+  photoViewerImage.alt=image.alt;
+  photoViewerCaption.textContent=card.querySelector('figcaption')?.textContent||image.alt;
+  photoViewer.showModal();
+}
+photoGrid.addEventListener('click',event=>{
+  const card=event.target.closest('.photo-card');
+  if(card)showPhoto(card);
+});
+photoGrid.addEventListener('keydown',event=>{
+  if((event.key==='Enter'||event.key===' ')&&event.target.closest('.photo-flip')){
+    event.preventDefault();
+    showPhoto(event.target.closest('.photo-card'));
+  }
+});
+document.getElementById('photoViewerClose').addEventListener('click',()=>photoViewer.close());
+photoViewer.addEventListener('click',event=>{
+  if(event.target===photoViewer)photoViewer.close();
+});
+photoViewer.addEventListener('close',()=>{
+  const scrollBehavior=document.documentElement.style.scrollBehavior;
+  document.documentElement.style.scrollBehavior='auto';
+  window.scrollTo({left:0,top:photoViewerScrollY,behavior:'auto'});
+  photoViewerOpener?.focus({preventScroll:true});
+  requestAnimationFrame(()=>{
+    window.scrollTo({left:0,top:photoViewerScrollY,behavior:'auto'});
+    document.documentElement.style.scrollBehavior=scrollBehavior;
+  });
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting){
+    e.target.classList.add('visible');
+    if(e.target.id==='ourPhotos')startPhotoSequence();
+  }
+}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body></html>
